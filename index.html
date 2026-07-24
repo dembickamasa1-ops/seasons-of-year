@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>life is beautiful</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+</body>
+
+</html>
+
+<body>
+
+    <header class="header">𝓵𝓲𝓯𝓮 𝓲𝓼 𝓫𝓮𝓪𝓾𝓽𝓲𝓯𝓾𝓵
+    </header>
+
+    <video id="background-video" class="background-video" autoplay muted loop playsinline>
+        <source src="images/summer-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="header-2">
+        <h1 id="zagolovok-2" class="zagolovok-2">THE PROJECT</h1>
+    </div>
+
+    <div class="info summer-info">
+        <p id="info-text" class="summer-p">
+            Пори року виникають не тому, що Земля влітку наближається до Сонця.
+            Головна причина — нахил земної осі, через який різні частини планети
+            отримують різну кількість сонячного світла.
+        </p>
+    </div>
+
+    <div class="buttons">
+
+        <button
+            onclick="myFunction(
+            'spring',
+            'Навесні дерева можуть «спілкуватися» між собою через підземні мережі грибниці. Через них вони здатні обмінюватися поживними речовинами та хімічними сигналами.', 'images/spring-video.mp4')"
+            class="spring">
+            spring
+        </button>
+
+        <button
+            onclick="myFunction('summer', 'У спекотні літні дні Ейфелева вежа може ставати вищою приблизно на 15 см. Це відбувається тому, що метал розширюється від тепла.', 'images/summer-video.mp4')"
+            class="summer">
+            summer
+        </button>
+
+        <button
+            onclick="myFunction('autumn', 'Червоне листя утворюється завдяки пігментам, які дерево може виробляти саме восени. Вважається, що вони можуть допомагати листю захищатися від надлишку світла та інших осінніх стресів.', 'images/autumn-video.mp4')"
+            class="autumn">
+            autumn
+        </button>
+
+        <button
+            onclick="myFunction('winter', 'Сніг здається білим, хоча окремі кристали льоду прозорі. Безліч кристалів розсіюють світло в різних напрямках, і разом вони сприймаються як біла поверхня.', 'images/winter-video.mp4')"
+            class="winter">
+            winter
+        </button>
+
+    </div>
+
+    <script>
+
+        function myFunction(season, text, video) {
+
+            document.getElementById("zagolovok-2").textContent =
+                "THE PROJECT - " + season.toUpperCase();
+
+            document.getElementById("info-text").textContent = text;
+
+            document.getElementById("background-video").src = video;
+        }
+
+        let pruvitannya = 'Вітаю на сайті!!! Перед переглядом хочу сказати що я трохи не дотрималась конкретного плану завдань що ви зазначали, але мені захотілось зробити трохи цікавіше(((. ChatGPT мені допомагав лише знайти помилки та поставити відео на фон. Гарного перегляду!! ✧⁠◝⁠(⁠⁰⁠▿⁠⁰⁠)⁠◜⁠✧'
+        alert(pruvitannya)
+    </script>
+
+</body>
+
+</html>
